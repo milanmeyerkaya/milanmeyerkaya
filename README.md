@@ -10,6 +10,9 @@ I build AI-enabled applications and cloud-based solutions for real-world workflo
 A serverless AWS-based music platform with a searchable catalog, media streaming and shareable playlists.
 [Explore the library](https://library.broomestella.com/music)
 
+### Organizational AI Assistant (eeden AI project)
+An AWS-based prototype for internal knowledge retrieval, document-grounded assistance and organizational workflows, using Amazon Bedrock, Python and serverless services. Private project; anonymized public showcase in preparation.
+
 ### Nona
 A local-first personal AI assistant combining RAG, agentic workflows and permission-controlled tool execution. Private project; public showcase in preparation.
 
